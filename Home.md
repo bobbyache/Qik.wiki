@@ -10,6 +10,8 @@ Also see:
 - [PATH and CLASSPATH](https://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
 - [Setting the CLASSPATH Variable in Windows 10](https://fullboarllc.com/setting-the-classpath-variable-in-windows-10/)
 
+
+
 ANTLR is actually made up of two main parts: the tool, used to generate the lexer and parser, and the runtime, needed to run them.
 
 The tool will be needed just by you, the language engineer, while the runtime will be included in the final software created by you.
@@ -36,6 +38,26 @@ java org.antlr.v4.Tool %*
 java org.antlr.v4.gui.TestRig %*
 // put them in the system PATH or any of the directories included in your PATH
 ```
+
+You can check that you can execute the jar file by typing this at the command line.
+```
+java -jar "C:\Programs\ANTLR\antlr-4.9.1-complete.jar"
+```
+
+You should get something to the effect of...
+
+```
+C:\Code\you\ANTLR>java -jar "C:\Programs\ANTLR\antlr-4.9.1-complete.jar"
+ANTLR Parser Generator  Version 4.9.1
+ -o ___              specify output directory where all output is generated
+ -lib ___            specify location of grammars, tokens files
+ -atn                generate rule augmented transition network diagrams
+...
+
+```
+And what this will tell you is that your CLASSPATH is successfully set up.
+
+
 ## Order of business
 
 - [ ] Get branch 2.0.0.0 Plugin-for-functions compiling correctly. This means getting the ANTLR4 grammar files generated again. Find out how to do this, and then document it for the future.
