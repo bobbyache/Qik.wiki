@@ -1,5 +1,8 @@
 # Qik
 
+- [The ANTLR Mega Tutorial](https://tomassetti.me/antlr-mega-tutorial/) is an excellent tutorial that covers all the basics of ANTLR. How to generate the grammar language files. There is information about getting this up and running in JavaScript as well as C#.
+
+
 ## Order of business
 
 - [ ] Get branch 2.0.0.0 Plugin-for-functions compiling correctly. This means getting the ANTLR4 grammar files generated again. Find out how to do this, and then document it for the future.
@@ -27,7 +30,3 @@ Is currently the tool used to generate and modify the grammar file. You can find
 - [ANTLRWorks: An ANTLR Grammar Development Environment](https://www.antlr.org/papers/antlrworks-draft.pdf)
 - [ANTLRWorks: The ANTLR GUI Development Environment](https://www.antlr3.org/works/)
 - [Using ANTLRWorks with Java.g](http://openjdk.java.net/projects/compiler-grammar/antlrworks/index.html)
-
-## Tutorial for Porting to JavaScript
-
-- [The ANTLR Mega Tutorial](https://tomassetti.me/antlr-mega-tutorial/)
