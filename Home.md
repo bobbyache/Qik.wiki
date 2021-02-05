@@ -12,6 +12,9 @@
 
 In order to have your generated files build to the obj folder of your solution you'll need to make sure that your g4 template has the following properties set for the file.
 
+
+## ANTLRWorks 2
+Is currently the tool used to generate and modify the grammar file. You can find the executable in OneDrive under Projects/ANTLRWorks.zip
 - Build Action: Antlr4
 - Copy to Output Directory: Do not copy
 - Custom Tool MSBuild:Compile
