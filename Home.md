@@ -30,4 +30,4 @@ Is currently the tool used to generate and modify the grammar file. You can find
 
 ## Tutorial for Porting to JavaScript
 
-- [The ANTLR Mega Tutorial](https://libraries.io/nuget/Antlr4.CodeGenerator)
+- [The ANTLR Mega Tutorial](https://tomassetti.me/antlr-mega-tutorial/)
