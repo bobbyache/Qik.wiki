@@ -1,10 +1,41 @@
 # Qik
 
-- [The ANTLR Mega Tutorial](https://tomassetti.me/antlr-mega-tutorial/) is an excellent tutorial that covers all the basics of ANTLR. How to generate the grammar language files. There is information about getting this up and running in JavaScript as well as C#.
 
+## Setup on Windows 10
+
+- [The ANTLR Mega Tutorial](https://tomassetti.me/antlr-mega-tutorial/) is an excellent tutorial that covers all the basics of ANTLR. How to generate the grammar language files. There is information about getting this up and running in JavaScript as well as C#.
 You'll want to take information from this tutorial and add it to this Wiki!
 
+Also see:
+- [PATH and CLASSPATH](https://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
+- [Setting the CLASSPATH Variable in Windows 10](https://fullboarllc.com/setting-the-classpath-variable-in-windows-10/)
 
+ANTLR is actually made up of two main parts: the tool, used to generate the lexer and parser, and the runtime, needed to run them.
+
+The tool will be needed just by you, the language engineer, while the runtime will be included in the final software created by you.
+
+The tool is always the same no matter which language you are targeting: it is a Java program that you need on your development machine. It is used to generate the lexer and parser. While the runtime is different for every language and must be available both to the developer and to the user. It is needed to run the program.
+
+The only requirement for the tool is that you have installed at least Java 1.7. To install the Java program, you need to download the latest version from the official site, which at the moment is [here](https://www.antlr.org/download/antlr-4.9.1-complete.jar)
+
+### Instructions
+1. copy the downloaded tool where you usually put third-party java libraries (ex. /usr/local/lib or C:\Program Files\Java\libs)
+2. add the tool to your CLASSPATH. Add it to your startup script (ex. .bash_profile)
+3. (optional) add also aliases to your startup script to simplify the usage of ANTLR
+
+
+```
+// 1. Copy antlr-4.9.1-complete.jar in C:\Program Files\Java\libs (or wherever you prefer)
+// 2. Append the location of ANTLR to the CLASSPATH variable on your system, or create a CLASSPATH variable if you have not done so before
+// you can do to that by pressing WIN + R and typing sysdm.cpl, then selecting Advanced (tab) > Environment variables > System Variables
+// CLASSPATH -> .;C:\Program Files\Java\libs\antlr-4.9.1-complete.jar;%CLASSPATH%
+// 3. Add aliases
+// create antlr4.bat  
+java org.antlr.v4.Tool %* 
+// create grun.bat  
+java org.antlr.v4.gui.TestRig %*
+// put them in the system PATH or any of the directories included in your PATH
+```
 ## Order of business
 
 - [ ] Get branch 2.0.0.0 Plugin-for-functions compiling correctly. This means getting the ANTLR4 grammar files generated again. Find out how to do this, and then document it for the future.
