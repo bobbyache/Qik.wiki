@@ -2,6 +2,8 @@
 
 - [The ANTLR Mega Tutorial](https://tomassetti.me/antlr-mega-tutorial/) is an excellent tutorial that covers all the basics of ANTLR. How to generate the grammar language files. There is information about getting this up and running in JavaScript as well as C#.
 
+You'll want to take information from this tutorial and add it to this Wiki!
+
 
 ## Order of business
 
