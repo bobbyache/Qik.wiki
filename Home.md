@@ -9,7 +9,7 @@ You'll want to take information from this tutorial and add it to this Wiki!
 Also see:
 - [PATH and CLASSPATH](https://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
 - [Setting the CLASSPATH Variable in Windows 10](https://fullboarllc.com/setting-the-classpath-variable-in-windows-10/)
-
+- [Java Tutorials - Common Problems (and Their Solutions)](https://docs.oracle.com/javase/tutorial/getStarted/problems/index.html) - See why 'javac' is not recognized as an internal or external command, operable program or batch file
 
 
 ANTLR is actually made up of two main parts: the tool, used to generate the lexer and parser, and the runtime, needed to run them.
@@ -56,6 +56,38 @@ ANTLR Parser Generator  Version 4.9.1
 
 ```
 And what this will tell you is that your CLASSPATH is successfully set up.
+
+Ensure that you can run the ANTLR Tools successfully:
+```
+java org.antlr.v4.Tool -Dlanguage=JavaScript "C:\Code\you\ANTLR\QikTemplate.g4"
+java org.antlr.v4.Tool -Dlanguage=CSharp "C:\Code\you\ANTLR\QikTemplate.g4"
+java org.antlr.v4.Tool -Dlanguage=Java "C:\Code\you\ANTLR\QikTemplate.g4"
+```
+If it runs correctly, you should generate the source files that you need.
+
+Once you've set up the batch files you'll be able to do the same thing like this:
+```
+antlr4 -Dlanguage=JavaScript "C:\Code\you\ANTLR\QikTemplate.g4"
+```
+
+
+### Test Rig
+In order to get the Test Rig to work you'll have to do a little more work. The Test Rig relies on the Java classes to be generated in order to work. On top of this, you'll need to compile those classes so that Test Rig can use reflection on the executable to run your file through the resulting Lexer and Parser. You'll find you need to follow these steps.
+
+Generate the Java Source Files
+```
+C:\Code\you\ANTLR>java org.antlr.v4.Tool -Dlanguage=Java "C:\Code\you\ANTLR\QikTemplate.g4"
+```
+Use the Java compiler to generate the executable
+```
+javac qiktemplate*.java
+```
+You might find that you get the following error:
+> 'javac' is not recognized as an internal or external command,
+operable program or batch file.
+
+This is because Windows cannot find the compiler. It may be because you haven't installed it, or it might be that the path is not setup correctly for Windows to find it. Here are some steps to help you [configure it](https://docs.oracle.com/javase/tutorial/getStarted/problems/index.html). The JDK can be installed from [here](https://docs.oracle.com/javase/8/docs/technotes/guides/install/windows_jdk_install.html).
+
 
 
 ## Order of business
