@@ -7,8 +7,8 @@
 
 ## Compiling Tips
 
-- [First steps with ANTLR4 in C #](http://franckgaspoz.fr/en/first-steps-with-antlr4-in-csharp/) - Description
-- [Getting Started with Visual Studio 2015 with Antlr 4 and C# and a SQL Grammar](https://fullboarllc.com/getting-started-with-visual-studio-2015-antlr4-c-and-a-sql-grammar/) - Description
+- [First steps with ANTLR4 in C #](http://franckgaspoz.fr/en/first-steps-with-antlr4-in-csharp/)
+- [Getting Started with Visual Studio 2015 with Antlr 4 and C# and a SQL Grammar](https://fullboarllc.com/getting-started-with-visual-studio-2015-antlr4-c-and-a-sql-grammar/)
 
 In order to have your generated files build to the obj folder of your solution you'll need to make sure that your g4 template has the following properties set for the file.
 
@@ -24,3 +24,10 @@ Nuget Package References
 
 ## ANTLRWorks 2
 Is currently the tool used to generate and modify the grammar file. You can find the executable in OneDrive under Projects/ANTLRWorks.zip
+- [ANTLRWorks: An ANTLR Grammar Development Environment](https://www.antlr.org/papers/antlrworks-draft.pdf)
+- [ANTLRWorks: The ANTLR GUI Development Environment](https://www.antlr3.org/works/)
+- [Using ANTLRWorks with Java.g](http://openjdk.java.net/projects/compiler-grammar/antlrworks/index.html)
+
+## Tutorial for Porting to JavaScript
+
+- [The ANTLR Mega Tutorial](https://libraries.io/nuget/Antlr4.CodeGenerator)
