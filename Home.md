@@ -6,13 +6,22 @@
 # ANTLR Setup on Windows 10
 
 ### The Tool and the Runtime
-ANTLR is actually made up of two main parts: the tool, used to generate the lexer and parser, and the runtime, needed to run them. 
+ANTLR is actually made up of two main parts: 
 
-The tool will be needed just by you, the language engineer, while the runtime will be included in the final software created by you. 
+- The **tool** is used to generate the lexer and parser. 
+- The **runtime** is used to run them. 
 
-The tool is always the same no matter which language you are targeting: it is a Java program that you need on your development machine. It is used to generate the lexer and parser. While the runtime is different for every language and must be available both to the developer and to the user. It is needed to run the program.
+#### The Tool
+The tool is for the language engineer. The tool is always the same no matter which language you are targeting: it is a Java program that you need on your development machine. It is used to generate the lexer and parser.
 
 The only requirement for the tool is that you have installed at least Java 1.7. To install the Java program, you need to download the latest version from the official site, which at the moment is [here](https://www.antlr.org/download/antlr-4.9.1-complete.jar)
+
+> Using Visual Studio Code and its [plugin](https://marketplace.visualstudio.com/items?itemName=mike-lischke.vscode-antlr4) means that you will not need to have the Java Tool installed on your system.
+
+#### The Runtime
+
+The runtime is different for every language and must be available both to the developer and to the user. It is needed to run the program.
+
 
 - [ANTLR Tool](ANTLR-Tool)
 - [ANTLR4 Runtime](ANTLR4-Runtime)
@@ -31,7 +40,3 @@ The only requirement for the tool is that you have installed at least Java 1.7. 
 
 - [ANTLR4 grammar syntax support](https://marketplace.visualstudio.com/items?itemName=mike-lischke.vscode-antlr4) Plugin for Visual Studio Code
 
-Also see:
-- [PATH and CLASSPATH](https://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
-- [Setting the CLASSPATH Variable in Windows 10](https://fullboarllc.com/setting-the-classpath-variable-in-windows-10/)
-- [Java Tutorials - Common Problems (and Their Solutions)](https://docs.oracle.com/javase/tutorial/getStarted/problems/index.html) - See why 'javac' is not recognized as an internal or external command, operable program or batch file
