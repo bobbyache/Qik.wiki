@@ -20,3 +20,5 @@ Since the runtime comes with its own build tool, you do not need to install the 
 If you are using the Visual Studio Extension you need to use the nuget package ANTLR4.runtime, authored by sharwell.
 
 [More Information](Original-ANTLR4-CSharp-Runtime)
+
+- [Using ANTLR4 with VsCode and VsCode-Tasks](https://www.youtube.com/watch?v=FPSuCMNoK-0) is a silent video which shows how someone is generating via Visual Studio Code
