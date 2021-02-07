@@ -27,6 +27,9 @@ The runtime is different for every language and must be available both to the de
 - [ANTLR4 Runtime](ANTLR4-Runtime)
 
 ## References
+
+- [Tutorial: Create a .NET class library using Visual Studio Code](https://docs.microsoft.com/en-us/dotnet/core/tutorials/library-with-visual-studio-code)
+
 - [The ANTLR Mega Tutorial](https://tomassetti.me/antlr-mega-tutorial/) is an excellent tutorial that covers all the basics of ANTLR. How to generate the grammar language files. There is information about getting this up and running in JavaScript as well as C#.
 
 - ANTLRWorks 2 Is currently the tool used to generate and modify the grammar file. You can find the executable in OneDrive under Projects/ANTLRWorks.zip
