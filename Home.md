@@ -15,7 +15,7 @@ The tool is always the same no matter which language you are targeting: it is a 
 The only requirement for the tool is that you have installed at least Java 1.7. To install the Java program, you need to download the latest version from the official site, which at the moment is [here](https://www.antlr.org/download/antlr-4.9.1-complete.jar)
 
 - [ANTLR Tool](ANTLR-Tool)
-- [Original ANTLR4 CSharp Runtime](Original-ANTLR4-CSharp-Runtime)
+- [ANTLR4 Runtime](ANTLR4-Runtime)
 
 ## References
 - [The ANTLR Mega Tutorial](https://tomassetti.me/antlr-mega-tutorial/) is an excellent tutorial that covers all the basics of ANTLR. How to generate the grammar language files. There is information about getting this up and running in JavaScript as well as C#.
