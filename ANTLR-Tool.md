@@ -67,3 +67,9 @@ You might find that you get the following error:
 operable program or batch file.
 
 This is because Windows cannot find the compiler. It may be because you haven't installed it, or it might be that the path is not setup correctly for Windows to find it. Here are some steps to help you [configure it](https://docs.oracle.com/javase/tutorial/getStarted/problems/index.html). The JDK can be installed from [here](https://docs.oracle.com/javase/8/docs/technotes/guides/install/windows_jdk_install.html).
+
+### References
+
+- [PATH and CLASSPATH](https://docs.oracle.com/javase/tutorial/essential/environment/paths.html)
+- [Setting the CLASSPATH Variable in Windows 10](https://fullboarllc.com/setting-the-classpath-variable-in-windows-10/)
+- [Java Tutorials - Common Problems (and Their Solutions)](https://docs.oracle.com/javase/tutorial/getStarted/problems/index.html) - See why 'javac' is not recognized as an internal or external command, operable program or batch file
