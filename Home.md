@@ -3,6 +3,10 @@
 - [ ] Get branch 2.0.0.0 Plugin-for-functions compiling correctly. This means getting the ANTLR4 grammar files generated again. Find out how to do this, and then document it for the future.
 - [ ] You mistakenly modified and committed the README.txt for you master branch. You may get a conflict when trying to merge the child branch back to master.
 
+# Qik Compilation
+
+ - Current build of Qik relies on the [Dynamic Type Descriptor](https://www.codeproject.com/Articles/415070/Dynamic-Type-Description-Framework-for-PropertyGri). The source code and DLL is available on your personal OneDrive account in your projects folder.
+
 # ANTLR Setup on Windows 10
 
 ### The Tool and the Runtime
