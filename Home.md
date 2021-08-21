@@ -1,3 +1,6 @@
+# Architecture
+- [Current Architecture](Current-Architecture)
+
 # Qik Order of business
 
 - [ ] Get branch 2.0.0.0 Plugin-for-functions compiling correctly. This means getting the ANTLR4 grammar files generated again. Find out how to do this, and then document it for the future.
