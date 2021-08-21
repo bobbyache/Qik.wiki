@@ -1,3 +1,6 @@
+# How to
+- [Run from the Command-line](Run-from-the-Command-line)
+
 # Architecture
 - [Current Architecture](Current-Architecture)
 
