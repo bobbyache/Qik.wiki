@@ -18,8 +18,8 @@ In this example a function is performed on `@val_1` and the function result is c
 
 @result =>
     switch upperCase(@val_1)
-        case "green" : "green"
-        case "BLUE" : lowerCase(@val_2) == "gravy" ? upperCase("happy") : upperCase("sad")
+        case "green" then "green"
+        case "BLUE" then lowerCase(@val_2) == "gravy" ? upperCase("happy") : upperCase("sad")
         else "RED"
 ;
 ```
@@ -28,8 +28,8 @@ Here is an example showing how it can be used with string concatenation.
 
 @result =>
 	switch upperCase(@val_1)
-		case "GREEN" : lowerCase("Green") + " grass"
-		case "BLUE" : lowerCase("Blue") + " grass"
+		case "GREEN" then lowerCase("Green") + " grass"
+		case "BLUE" then lowerCase("Blue") + " grass"
 		else lowerCase("Yellow") + " grass"
 ;
 ```
