@@ -6,8 +6,8 @@
 
 @result => 
     switch @testVal
-        case "Yellow" : "YELLOW"
-        case "Green" : "GREEN"
+        case "Yellow" then "YELLOW"
+        case "Green" then "GREEN"
         else "RED"
 ;
 ```
