@@ -1,3 +1,33 @@
+## The If Statement
+```
+@val_1 => "1";
+
+@result =>
+	if @val_1 == "1" then
+		lowerCase("GREEN")
+									
+	else
+		lowerCase("BLACK")
+;
+```
+```
+@val_1 => "2";
+
+@result =>
+	if @val_1 == "1" then
+		lowerCase("GREEN")
+		
+	else if @val_1 == "2" then
+		lowerCase("ORANGE")
+		
+	else if @val_1 == "2" then
+		lowerCase("ORANGE")
+		
+	else
+		lowerCase("BLACK")
+;
+```
+
 ## The Switch Statement
 
 `@testVal` is compared to the case list and if a match the appropriate value is returned. In this case it is the upper case value of the test value.
