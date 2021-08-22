@@ -6,6 +6,7 @@ Much of what you do manually can be generated. This is another attempt to limit 
 
 # How to
 - [Run from the Command-line](Run-from-the-Command-line)
+- [Syntax Guide](Syntax-Guide)
 
 # Architecture
 - [Current Architecture](Current-Architecture)
