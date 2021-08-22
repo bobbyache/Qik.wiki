@@ -23,3 +23,13 @@ In this example a function is performed on `@val_1` and the function result is c
         else "RED"
 ;
 ```
+Here is an example showing how it can be used with string concatenation.
+```
+
+@result =>
+	switch upperCase(@val_1)
+		case "GREEN" : lowerCase("Green") + " grass"
+		case "BLUE" : lowerCase("Blue") + " grass"
+		else lowerCase("Yellow") + " grass"
+;
+```
