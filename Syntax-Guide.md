@@ -9,10 +9,9 @@ The new line constant is `NEWLINE`.
 Abbreviates text so that the following `Hello World`, `hello world`, `HelloWorld`, and `hello_world`, turns into `hw`.
 #### Arguments:
 - *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
 ### Usage
 ```
-@output => abbreviate(arg1, arg2, arg3)
+@output => abbreviate(expression)
 ```
 
 ## Base64 Decoding
@@ -23,7 +22,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => base64Decode(arg1, arg2, arg3)
+@output => base64Decode(expression, *expression2*, *expression3*)
 ```
 
 ## Base64 Encoding
@@ -34,7 +33,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => base64Encode(arg1, arg2, arg3)
+@output => base64Encode(expression, *expression2*, *expression3*)
 ```
 
 ## Camel Casing
@@ -45,7 +44,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => camelCase(arg1, arg2, arg3)
+@output => camelCase(expression, *expression2*, *expression3*)
 ```
 
 ## Current Date
@@ -56,7 +55,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => currentDate(arg1, arg2, arg3)
+@output => currentDate(expression, *expression2*, *expression3*)
 ```
 
 ## Double Quoting
@@ -67,7 +66,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => doubleQuote(arg1, arg2, arg3)
+@output => doubleQuote(expression, *expression2*, *expression3*)
 ```
 
 ## Guid (Generate)
@@ -78,7 +77,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => guid(arg1, arg2, arg3)
+@output => guid(expression, *expression2*, *expression3*)
 ```
 
 ## HTML Decoding
@@ -89,7 +88,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => htmlDecode(arg1, arg2, arg3)
+@output => htmlDecode(expression, *expression2*, *expression3*)
 ```
 
 ## HTML Encoding
@@ -100,7 +99,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => htmlEncode(arg1, arg2, arg3)
+@output => htmlEncode(expression, *expression2*, *expression3*)
 ```
 
 ## Indenting Lines
@@ -111,7 +110,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => indentLine(arg1, arg2, arg3)
+@output => indentLine(expression, *expression2*, *expression3*)
 ```
 
 ## Inline Decision
@@ -122,7 +121,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => iif(arg1, arg2, arg3)
+@output => iif(expression, *expression2*, *expression3*)
 ```
 
 ## Lower Casing
@@ -133,7 +132,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => lowerCase(arg1, arg2, arg3)
+@output => lowerCase(expression, *expression2*, *expression3*)
 ```
 
 ## Padding Left
@@ -144,7 +143,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => padLeft(arg1, arg2, arg3)
+@output => padLeft(expression, *expression2*, *expression3*)
 ```
 
 ## Padding Right
@@ -155,7 +154,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => padRight(arg1, arg2, arg3)
+@output => padRight(expression, *expression2*, *expression3*)
 ```
 
 ## Proper Casing
@@ -166,7 +165,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => properCase(arg1, arg2, arg3)
+@output => properCase(expression, *expression2*, *expression3*)
 ```
 
 ## Removing Punctuation
@@ -177,7 +176,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => removePunctuation(arg1, arg2, arg3)
+@output => removePunctuation(expression, *expression2*, *expression3*)
 ```
 
 ## Removing Spaces
@@ -188,7 +187,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => removeSpaces(arg1, arg2, arg3)
+@output => removeSpaces(expression, *expression2*, *expression3*)
 ```
 
 ## Replacing
@@ -199,7 +198,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => replace(arg1, arg2, arg3)
+@output => replace(expression, *expression2*, *expression3*)
 ```
 
 ## Upper Casing
@@ -210,7 +209,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => upperCase(arg1, arg2, arg3)
+@output => upperCase(expression, *expression2*, *expression3*)
 ```
 
 ## URL Decoding
@@ -221,7 +220,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => urlDecode(arg1, arg2, arg3)
+@output => urlDecode(expression, *expression2*, *expression3*)
 ```
 
 ## URL Encoding
@@ -232,7 +231,7 @@ desc
 - *Arg2* - Optional. desc
 ### Usage
 ```
-@output => urlEncode(arg1, arg2, arg3)
+@output => urlEncode(expression, *expression2*, *expression3*)
 ```
 
 
