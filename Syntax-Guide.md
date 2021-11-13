@@ -62,7 +62,7 @@ Surround the text expression argument with double quotes.
 - *Arg1* - **Required**. The text expression to double quote.
 #### Usage
 ```
-@output => doubleQuote(expression, [expression2], [expression3])
+@output => doubleQuote(expression)
 ```
 
 ### GUID (Generate)
@@ -122,90 +122,88 @@ Return either `expression2` or `expression3` based on whether `expression` is tr
 
 ## Lower Casing
 #### Description
-desc
+Convert the text expression to lower case characters.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The expression to transform.
 ### Usage
 ```
-@output => lowerCase(expression, [expression2], [expression3])
+@output => lowerCase(expression)
 ```
 
 ## Padding Left
 #### Description
-desc
+Pad the text expression with a specified number of characters to the left of the expression.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The text expression to transform.
+- *Arg2* - **Required**. The character used to pad the expression.
+- *Arg3* - **Required**. The number of times to pad.
 ### Usage
 ```
-@output => padLeft(expression, [expression2], [expression3])
+@output => padLeft(expression, character, noOfTimes)
 ```
 
 ## Padding Right
 #### Description
-desc
+Pad the text expression with a specified number of characters to the right of the expression.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The text expression to transform.
+- *Arg2* - **Required**. The character used to pad the expression.
+- *Arg3* - **Required**. The number of times to pad.
 ### Usage
 ```
-@output => padRight(expression, [expression2], [expression3])
+@output => padRight(expression, character, noOfTimes)
 ```
 
 ## Proper Casing
 #### Description
-desc
+Write compound words or phrases with no spaces with each word element beginning with an uppercase letter:
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The text expression to transform.
 ### Usage
 ```
-@output => properCase(expression, [expression2], [expression3])
+@output => properCase(expression)
 ```
 
 ## Removing Punctuation
 #### Description
-desc
+Remove all punctuation from the text expression.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The text expression to transform.
 ### Usage
 ```
-@output => removePunctuation(expression, [expression2], [expression3])
+@output => removePunctuation(expression)
 ```
 
 ## Removing Spaces
 #### Description
-desc
+Removes all white space between characters in the text expression.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The text expression to transform.
 ### Usage
 ```
-@output => removeSpaces(expression, [expression2], [expression3])
+@output => removeSpaces(expression)
 ```
 
 ## Replacing
 #### Description
-desc
+Replace text within a text expression.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The text expression within which the replacement will take place.
+- *Arg2* - **Required**. The text to replace.
+- *Arg3* - **Required**. The replacement text.
 ### Usage
 ```
-@output => replace(expression, [expression2], [expression3])
+@output => replace(expression, replaceText, replacementText)
 ```
 
 ## Upper Casing
 #### Description
-desc
+Convert the text expression to uppercase characters.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The text expression to transform.
 ### Usage
 ```
-@output => upperCase(expression, [expression2], [expression3])
+@output => upperCase(expression)
 ```
 
 ## URL Decoding
