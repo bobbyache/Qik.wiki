@@ -5,7 +5,7 @@ The new line constant is `NEWLINE`.
 # Functions
 
 ## Abreviate
-#### Description**
+#### Description
 Abbreviates text so that the following `Hello World`, `hello world`, `HelloWorld`, and `hello_world`, turns into `hw`.
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -13,8 +13,9 @@ Abbreviates text so that the following `Hello World`, `hello world`, `HelloWorld
 ```
 @output => abbreviate(expression)
 ```
+
 ## Base64 Decoding
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -25,7 +26,7 @@ desc
 ```
 
 ## Base64 Encoding
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -36,7 +37,7 @@ desc
 ```
 
 ## Camel Casing
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -47,7 +48,7 @@ desc
 ```
 
 ## Current Date
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -58,7 +59,7 @@ desc
 ```
 
 ## Double Quoting
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -69,7 +70,7 @@ desc
 ```
 
 ## Guid (Generate)
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -80,7 +81,7 @@ desc
 ```
 
 ## HTML Decoding
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -91,7 +92,7 @@ desc
 ```
 
 ## HTML Encoding
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -102,7 +103,7 @@ desc
 ```
 
 ## Indenting Lines
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -113,7 +114,7 @@ desc
 ```
 
 ## Inline Decision
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -124,7 +125,7 @@ desc
 ```
 
 ## Lower Casing
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -135,7 +136,7 @@ desc
 ```
 
 ## Padding Left
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -146,7 +147,7 @@ desc
 ```
 
 ## Padding Right
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -157,7 +158,7 @@ desc
 ```
 
 ## Proper Casing
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -168,7 +169,7 @@ desc
 ```
 
 ## Removing Punctuation
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -179,7 +180,7 @@ desc
 ```
 
 ## Removing Spaces
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -190,7 +191,7 @@ desc
 ```
 
 ## Replacing
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -201,7 +202,7 @@ desc
 ```
 
 ## Upper Casing
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -212,7 +213,7 @@ desc
 ```
 
 ## URL Decoding
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -223,7 +224,7 @@ desc
 ```
 
 ## URL Encoding
-#### Description**
+#### Description
 desc
 #### Arguments:
 - *Arg1* - **Required**. desc
@@ -232,9 +233,6 @@ desc
 ```
 @output => urlEncode(expression, [expression2], [expression3])
 ```
-
-
-
 
 # Flow of Control
 
