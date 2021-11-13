@@ -16,68 +16,63 @@ Abbreviates text so that the following `Hello World`, `hello world`, `HelloWorld
 
 ## Base64 Decoding
 #### Description
-desc
+Decode to the original text from Base64 format.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The string or expression to decode.
 ### Usage
 ```
-@output => base64Decode(expression, [expression2], [expression3])
+@output => base64Decode(expression)
 ```
 
 ## Base64 Encoding
 #### Description
-desc
+Encodes a text string to a Base64 format.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The string or expression to encode.
 ### Usage
 ```
-@output => base64Encode(expression, [expression2], [expression3])
+@output => base64Encode(expression)
 ```
 
 ## Camel Casing
 #### Description
-desc
+Write compound words or phrases with no spaces and an initial lowercase letter, with each remaining word element beginning with an uppercase letter:
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The compound words (or phrase).
 ### Usage
 ```
-@output => camelCase(expression, [expression2], [expression3])
+@output => camelCase(expression)
 ```
 
 ## Current Date
 #### Description
-desc
+Display today's date.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - Optional. The required format of the date string. The default is`dd/MM/yyyy`. The format is based on the [.NET string format rules](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) for `DateTime`.
+
 ### Usage
 ```
-@output => currentDate(expression, [expression2], [expression3])
+@output => currentDate([date_expression])
 ```
 
 ## Double Quoting
 #### Description
-desc
+Surround the text expression argument with double quotes.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The text expression to double quote.
 ### Usage
 ```
 @output => doubleQuote(expression, [expression2], [expression3])
 ```
 
-## Guid (Generate)
+## GUID (Generate)
 #### Description
-desc
+Generates a random GUID.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - Optional. Use `u` or `U` for upper case or `l` or `L` for lower case. If no argument is specified, a lower case GUID is generated.
 ### Usage
 ```
-@output => guid(expression, [expression2], [expression3])
+@output => guid([expression])
 ```
 
 ## HTML Decoding
