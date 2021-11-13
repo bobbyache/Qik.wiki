@@ -86,7 +86,7 @@ HTML encoding makes sure that text is displayed correctly in the browser and not
 @output => htmlDecode(expression)
 ```
 
-## HTML Encoding
+### HTML Encoding
 #### Description
 HTML encoding makes sure that text is displayed correctly in the browser and not interpreted by the browser as HTML. For example, if a text string contains a less than sign 9(<) or greater than sign (>), the browser would interpret these characters as the opening or closing bracket of an HTML tag.
 #### Arguments:
