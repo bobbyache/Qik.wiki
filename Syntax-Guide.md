@@ -9,7 +9,7 @@ The new line constant is `NEWLINE`.
 Abbreviates text so that the following `Hello World`, `hello world`, `HelloWorld`, and `hello_world`, turns into `hw`.
 #### Arguments:
 - *Arg1* - **Required**. desc
-### Usage
+#### Usage
 ```
 @output => abbreviate(expression)
 ```
@@ -19,7 +19,7 @@ Abbreviates text so that the following `Hello World`, `hello world`, `HelloWorld
 Decode to the original text from Base64 format.
 #### Arguments:
 - *Arg1* - **Required**. The string or expression to decode.
-### Usage
+#### Usage
 ```
 @output => base64Decode(expression)
 ```
@@ -29,7 +29,7 @@ Decode to the original text from Base64 format.
 Encodes a text string to a Base64 format.
 #### Arguments:
 - *Arg1* - **Required**. The string or expression to encode.
-### Usage
+#### Usage
 ```
 @output => base64Encode(expression)
 ```
@@ -39,7 +39,7 @@ Encodes a text string to a Base64 format.
 Write compound words or phrases with no spaces and an initial lowercase letter, with each remaining word element beginning with an uppercase letter:
 #### Arguments:
 - *Arg1* - **Required**. The compound words (or phrase).
-### Usage
+#### Usage
 ```
 @output => camelCase(expression)
 ```
@@ -50,7 +50,7 @@ Display today's date.
 #### Arguments:
 - *Arg1* - Optional. The required format of the date string. The default is`dd/MM/yyyy`. The format is based on the [.NET string format rules](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) for `DateTime`.
 
-### Usage
+#### Usage
 ```
 @output => currentDate([date_expression])
 ```
@@ -60,7 +60,7 @@ Display today's date.
 Surround the text expression argument with double quotes.
 #### Arguments:
 - *Arg1* - **Required**. The text expression to double quote.
-### Usage
+#### Usage
 ```
 @output => doubleQuote(expression, [expression2], [expression3])
 ```
@@ -70,7 +70,7 @@ Surround the text expression argument with double quotes.
 Generates a random GUID.
 #### Arguments:
 - *Arg1* - Optional. Use `u` or `U` for upper case or `l` or `L` for lower case. If no argument is specified, a lower case GUID is generated.
-### Usage
+#### Usage
 ```
 @output => guid([expression])
 ```
@@ -81,7 +81,7 @@ Decodes from HTML encoded text back to normal text.
 HTML encoding makes sure that text is displayed correctly in the browser and not interpreted by the browser as HTML. For example, if a text string contains a less than sign 9(<) or greater than sign (>), the browser would interpret these characters as the opening or closing bracket of an HTML tag.
 #### Arguments:
 - *Arg1* - **Required**. The HTML text to decode.
-### Usage
+#### Usage
 ```
 @output => htmlDecode(expression)
 ```
@@ -91,7 +91,7 @@ HTML encoding makes sure that text is displayed correctly in the browser and not
 HTML encoding makes sure that text is displayed correctly in the browser and not interpreted by the browser as HTML. For example, if a text string contains a less than sign 9(<) or greater than sign (>), the browser would interpret these characters as the opening or closing bracket of an HTML tag.
 #### Arguments:
 - *Arg1* - **Required**. The HTML text to encode.
-### Usage
+#### Usage
 ```
 @output => htmlEncode(expression)
 ```
@@ -103,7 +103,7 @@ Indents text by a specified number of spaces or tabs (defaulting to tabs).
 - *Arg1* - **Required**. The expression to be indented.
 - *Arg2* - **Required**. The number of indentations.
 - *Arg3* - Optional. The type of indentation specified by either "TAB" or "SPACE" constant text. Defaults to "SPACE".
-### Usage
+#### Usage
 ```
 @output => indentLine(expression, noOfIndentations, [type])
 ```
@@ -115,7 +115,7 @@ Return either `expression2` or `expression3` based on whether `expression` is tr
 - *Arg1* - **Required**. The expression to compare for equality.
 - *Arg2* - **Required**. The true output.
 - *Arg3* - **Required**. The false output.
-### Usage
+#### Usage
 ```
 @output => iif(expression, [expression2], [expression3])
 ```
