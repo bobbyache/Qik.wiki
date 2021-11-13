@@ -4,7 +4,7 @@ The new line constant is `NEWLINE`.
 
 # Functions
 
-## Abreviate
+### Abreviate
 #### Description
 Abbreviates text so that the following `Hello World`, `hello world`, `HelloWorld`, and `hello_world`, turns into `hw`.
 #### Arguments:
@@ -14,7 +14,7 @@ Abbreviates text so that the following `Hello World`, `hello world`, `HelloWorld
 @output => abbreviate(expression)
 ```
 
-## Base64 Decoding
+### Base64 Decoding
 #### Description
 Decode to the original text from Base64 format.
 #### Arguments:
@@ -24,7 +24,7 @@ Decode to the original text from Base64 format.
 @output => base64Decode(expression)
 ```
 
-## Base64 Encoding
+### Base64 Encoding
 #### Description
 Encodes a text string to a Base64 format.
 #### Arguments:
@@ -34,7 +34,7 @@ Encodes a text string to a Base64 format.
 @output => base64Encode(expression)
 ```
 
-## Camel Casing
+### Camel Casing
 #### Description
 Write compound words or phrases with no spaces and an initial lowercase letter, with each remaining word element beginning with an uppercase letter:
 #### Arguments:
@@ -44,7 +44,7 @@ Write compound words or phrases with no spaces and an initial lowercase letter, 
 @output => camelCase(expression)
 ```
 
-## Current Date
+### Current Date
 #### Description
 Display today's date.
 #### Arguments:
@@ -55,7 +55,7 @@ Display today's date.
 @output => currentDate([date_expression])
 ```
 
-## Double Quoting
+### Double Quoting
 #### Description
 Surround the text expression argument with double quotes.
 #### Arguments:
@@ -65,7 +65,7 @@ Surround the text expression argument with double quotes.
 @output => doubleQuote(expression, [expression2], [expression3])
 ```
 
-## GUID (Generate)
+### GUID (Generate)
 #### Description
 Generates a random GUID.
 #### Arguments:
@@ -75,23 +75,22 @@ Generates a random GUID.
 @output => guid([expression])
 ```
 
-## HTML Decoding
+### HTML Decoding
 #### Description
-desc
+Decodes from HTML encoded text back to normal text.
+HTML encoding makes sure that text is displayed correctly in the browser and not interpreted by the browser as HTML. For example, if a text string contains a less than sign 9(<) or greater than sign (>), the browser would interpret these characters as the opening or closing bracket of an HTML tag.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The HTML text to decode.
 ### Usage
 ```
-@output => htmlDecode(expression, [expression2], [expression3])
+@output => htmlDecode(expression)
 ```
 
 ## HTML Encoding
 #### Description
-desc
+HTML encoding makes sure that text is displayed correctly in the browser and not interpreted by the browser as HTML. For example, if a text string contains a less than sign 9(<) or greater than sign (>), the browser would interpret these characters as the opening or closing bracket of an HTML tag.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The HTML text to encode.
 ### Usage
 ```
 @output => htmlEncode(expression, [expression2], [expression3])
