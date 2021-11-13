@@ -6,7 +6,7 @@ The new line constant is `NEWLINE`.
 
 ## Abreviate
 #### Description**
-Abbreviates text so that the following "Hello World".. "hello world".. "HelloWorld".. and "hello_world" turns into `hw`.
+Abbreviates text so that the following `Hello World`, `hello world`, `HelloWorld`, and `hello_world`, turns into `hw`.
 #### Arguments:
 - *Arg1* - **Required**. desc
 - *Arg2* - Optional. desc
