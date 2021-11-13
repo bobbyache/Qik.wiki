@@ -1,3 +1,7 @@
+## Constants
+
+The new line constant is `NEWLINE`.
+
 ## The If Statement
 ```
 @val_1 => "1";
