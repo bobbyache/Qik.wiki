@@ -93,26 +93,28 @@ HTML encoding makes sure that text is displayed correctly in the browser and not
 - *Arg1* - **Required**. The HTML text to encode.
 ### Usage
 ```
-@output => htmlEncode(expression, [expression2], [expression3])
+@output => htmlEncode(expression)
 ```
 
-## Indenting Lines
+### Indenting Lines
 #### Description
-desc
+Indents text by a specified number of spaces or tabs (defaulting to tabs).
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The expression to be indented.
+- *Arg2* - **Required**. The number of indentations.
+- *Arg3* - Optional. The type of indentation specified by either "TAB" or "SPACE" constant text. Defaults to "SPACE".
 ### Usage
 ```
-@output => indentLine(expression, [expression2], [expression3])
+@output => indentLine(expression, noOfIndentations, [type])
 ```
 
-## Inline Decision
+### Inline Decision
 #### Description
-desc
+Return either `expression2` or `expression3` based on whether `expression` is true or not. Supported operators include `!=` and `==`.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. The expression to compare for equality.
+- *Arg2* - **Required**. The true output.
+- *Arg3* - **Required**. The false output.
 ### Usage
 ```
 @output => iif(expression, [expression2], [expression3])
