@@ -120,7 +120,7 @@ Return either `expression2` or `expression3` based on whether `expression` is tr
 @output => iif(expression, [expression2], [expression3])
 ```
 
-## Lower Casing
+### Lower Casing
 #### Description
 Convert the text expression to lower case characters.
 #### Arguments:
@@ -130,7 +130,7 @@ Convert the text expression to lower case characters.
 @output => lowerCase(expression)
 ```
 
-## Padding Left
+### Padding Left
 #### Description
 Pad the text expression with a specified number of characters to the left of the expression.
 #### Arguments:
@@ -142,7 +142,7 @@ Pad the text expression with a specified number of characters to the left of the
 @output => padLeft(expression, character, noOfTimes)
 ```
 
-## Padding Right
+### Padding Right
 #### Description
 Pad the text expression with a specified number of characters to the right of the expression.
 #### Arguments:
@@ -154,7 +154,7 @@ Pad the text expression with a specified number of characters to the right of th
 @output => padRight(expression, character, noOfTimes)
 ```
 
-## Proper Casing
+### Proper Casing
 #### Description
 Write compound words or phrases with no spaces with each word element beginning with an uppercase letter:
 #### Arguments:
@@ -164,7 +164,7 @@ Write compound words or phrases with no spaces with each word element beginning 
 @output => properCase(expression)
 ```
 
-## Removing Punctuation
+### Removing Punctuation
 #### Description
 Remove all punctuation from the text expression.
 #### Arguments:
@@ -174,7 +174,7 @@ Remove all punctuation from the text expression.
 @output => removePunctuation(expression)
 ```
 
-## Removing Spaces
+### Removing Spaces
 #### Description
 Removes all white space between characters in the text expression.
 #### Arguments:
@@ -184,7 +184,7 @@ Removes all white space between characters in the text expression.
 @output => removeSpaces(expression)
 ```
 
-## Replacing
+### Replacing
 #### Description
 Replace text within a text expression.
 #### Arguments:
@@ -196,7 +196,7 @@ Replace text within a text expression.
 @output => replace(expression, replaceText, replacementText)
 ```
 
-## Upper Casing
+### Upper Casing
 #### Description
 Convert the text expression to uppercase characters.
 #### Arguments:
@@ -206,26 +206,24 @@ Convert the text expression to uppercase characters.
 @output => upperCase(expression)
 ```
 
-## URL Decoding
+### URL Decoding
 #### Description
-desc
+URL encoding converts characters into a format that can be transmitted over the Internet. URLs can only be sent over the Internet using the ASCII character-set. Since URLs often contain characters outside the ASCII set, the URL has to be converted into a valid ASCII format. ... URLs cannot contain spaces. This function decodes a previously encoded text expression.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. Text expression to decode.
 ### Usage
 ```
-@output => urlDecode(expression, [expression2], [expression3])
+@output => urlDecode(expression)
 ```
 
-## URL Encoding
+### URL Encoding
 #### Description
-desc
+URL encoding converts characters into a format that can be transmitted over the Internet. URLs can only be sent over the Internet using the ASCII character-set. Since URLs often contain characters outside the ASCII set, the URL has to be converted into a valid ASCII format. ... URLs cannot contain spaces. This function encodes a  text expression.
 #### Arguments:
-- *Arg1* - **Required**. desc
-- *Arg2* - Optional. desc
+- *Arg1* - **Required**. Text expression to encode.
 ### Usage
 ```
-@output => urlEncode(expression, [expression2], [expression3])
+@output => urlEncode(expression)
 ```
 
 # Flow of Control
