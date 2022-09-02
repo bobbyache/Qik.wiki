@@ -2,9 +2,9 @@
 Add to your user environment variable path.
 
 ```bash
-qikconsole -p ./xd-deployment.json
+QikConsole gen simple -f ./xd-administration/xd-administration.json
 ```
 
 ```powershell
-qikconsole -p xd-xchangedocs.json
+QikConsole gen simple -f xd-administration/xd-administration.json
 ```
